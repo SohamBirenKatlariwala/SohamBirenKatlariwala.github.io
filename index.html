@@ -111,7 +111,7 @@ a:hover { text-decoration-color: var(--accent); }
 .photo { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 35%; border-radius: 8px; border: 1px solid var(--rule); box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.45); margin-top: 34px; }
 .interests { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 22px 0 0; }
 .interests li { list-style: none; font-size: 0.78rem; padding: 3px 10px; border: 1px solid var(--rule); border-radius: 999px; color: var(--muted); }
-.stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 0 0 24px; }
+.stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 0 0 24px; }
 .stat { padding: 18px 16px 16px; display: grid; gap: 2px; }
 .stat + .stat { border-left: 1px solid var(--rule); }
 .stat b { font-family: var(--font-display); font-weight: 400; font-size: 2.2rem; line-height: 1; font-variant-numeric: tabular-nums; }
@@ -215,7 +215,7 @@ footer a { color: var(--muted); }
   .photo { width: 200px; order: -1; margin-top: 0; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stat.total { grid-column: 1 / -1; }
-  .stat:nth-child(2), .stat:nth-child(4) { border-left: 0; }
+  .stat:nth-child(2), .stat:nth-child(4), .stat:nth-child(6) { border-left: 0; }
   .stat:nth-child(n+2) { border-top: 1px solid var(--rule); }
   .themes, .picks { grid-template-columns: 1fr; }
   .edu { grid-template-columns: 1fr; }
@@ -309,9 +309,10 @@ footer a { color: var(--muted); }
     <img class="photo" src="images/profile.jpg" alt="Soham Biren Katlariwala">
   </div>
   <div class="stats" aria-label="Research output">
-        <div class="stat total"><b>65</b><span>total publications</span></div>
+        <div class="stat total"><b>65</b><span>total outputs</span></div>
         <div class="stat"><b>4</b><span>journal articles and letters</span></div>
-        <div class="stat"><b>57</b><span>conference papers and presentations</span></div>
+        <div class="stat"><b>27</b><span>conference papers</span></div>
+        <div class="stat"><b>30</b><span>conference abstracts</span></div>
         <div class="stat"><b>4</b><span>preprints and datasets</span></div>
         <div class="stat"><b>25</b><span>first- or sole-author</span></div>
       </div>
@@ -545,7 +546,7 @@ footer a { color: var(--muted); }
             <span class="venue">9th International Conference on Mechanical, Industrial and Energy Engineering (ICMIEE 2026), KUET, Khulna, Bangladesh, 17–19 December 2026.</span>
           </li>
           <li class="pub" data-type="conference">
-            <div class="pub-head"><span class="id">C43</span><span class="badge">Abstract</span><span class="badge wait">Accepted</span></div>
+            <div class="pub-head"><span class="id">C43</span><span class="badge">Abstract</span><span class="badge ok">Presented</span></div>
             <span class="title">The impact of beta-blocker therapy on clinical outcomes in patients with heart failure and preserved ejection fraction (LVEF &ge;50%): a systematic review and meta-analysis</span>
             <span class="authors">Marioly Dahinira Herrera Ancieta, Alejandro Jesús Fernández Robles Gil, Crystal Ariel Ek Góngora, Hanna Fathima Haseena, Gerardo Hernández Zavaleta, Federico Ferrari, Edwing Gianfranco Nomberto Orbegoso, Claudio Lobato Villanueva, Karla Rebeca López Oropeza, Melanie Soriano Abarca, Daniel Paulino-González, Andrea Cristina Beltrán-de la Fuente, <b>Soham Biren Katlariwala</b></span>
             <span class="venue">87th National Congress of the Italian Society of Cardiology (SIC 2026), Rome, Italy, 10–13 December 2026.</span>
@@ -581,13 +582,13 @@ footer a { color: var(--muted); }
             <span class="venue">68th American Society of Hematology (ASH) Annual Meeting and Exposition, 2026. <em>Blood</em>. 2026;148(Suppl 1):6990–6991.</span><span class="links"><a href="https://doi.org/10.1182/blood-2026-6990" target="_blank" rel="noopener">doi:10.1182/blood-2026-6990</a></span>
           </li>
           <li class="pub first" data-type="conference">
-            <div class="pub-head"><span class="id">C37</span><span class="badge wait">Accepted · IEEE</span></div>
+            <div class="pub-head"><span class="id">C37</span><span class="badge ok">Presented · IEEE</span></div>
             <span class="title">Does shift-aware conformal correction help? An audit-gated study on cross-site breast ultrasound</span>
             <span class="authors"><b>Soham Biren Katlariwala</b>, Nirban Roy, Shreyan Kundu, Adeyinka Adedigba, Rammohan Mallipeddi</span>
             <span class="venue">IEEE International Conference on Bioinformatics and Bioengineering (BIBE 2026). Full paper accepted.</span>
           </li>
           <li class="pub" data-type="conference">
-            <div class="pub-head"><span class="id">C36</span><span class="badge wait">Accepted · IEEE</span></div>
+            <div class="pub-head"><span class="id">C36</span><span class="badge ok">Presented · IEEE</span></div>
             <span class="title">CLEAR-Net: adaptive denoising for robust polyp segmentation</span>
             <span class="authors">Nirban Roy, <b>Soham Biren Katlariwala</b>, Shreyan Kundu, Adeyinka Adedigba, Rammohan Mallipeddi</span>
             <span class="venue">IEEE International Conference on Bioinformatics and Bioengineering (BIBE 2026). Full paper accepted.</span>
@@ -683,7 +684,7 @@ footer a { color: var(--muted); }
             <span class="venue">Transcatheter Cardiovascular Therapeutics (TCT) 2026, San Diego, CA. <em>JACC</em>. 2026;88(18_Suppl):B409. Abstract TCT-958.</span><span class="links"><a href="https://doi.org/10.1016/j.jacc.2026.09.1168" target="_blank" rel="noopener">doi:10.1016/j.jacc.2026.09.1168</a></span>
           </li>
           <li class="pub first" data-type="conference">
-            <div class="pub-head"><span class="id">C20</span><span class="badge">Abstract</span><span class="badge wait">Accepted</span></div>
+            <div class="pub-head"><span class="id">C20</span><span class="badge">Abstract</span><span class="badge ok">Presented</span></div>
             <span class="title">Conformal prediction versus classical parametric reliability models for fatigue life: a fairness-corrected statistical comparison</span>
             <span class="authors"><b>Soham Biren Katlariwala</b>, Jigarkumar D. Patel, Jigneshkumar A. Chauhan, Narendrakumar I. Patel, Dhaval K. Raval, Chandrakant D. Prajapati</span>
             <span class="venue">1st International Conference on Numerical Methods and Statistical Computing for Engineering Applications (NUMSTAT 2026), ABV-Indian Institute of Information Technology and Management Gwalior, India, 31 October – 1 November 2026. Abstract 09M.</span>
@@ -726,31 +727,31 @@ footer a { color: var(--muted); }
             <span class="links"><a href="https://openreview.net/forum?id=gnMnqG08xo" target="_blank" rel="noopener">OpenReview</a></span>
           </li>
           <li class="pub" data-type="conference">
-            <div class="pub-head"><span class="id">C13</span><span class="badge wait">Accepted</span></div>
+            <div class="pub-head"><span class="id">C13</span><span class="badge ok">Presented</span></div>
             <span class="title">Whose Cuisine? Cultural bias in digital eating support systems</span>
             <span class="authors">Sharmin Sultana Lincoln, <b>Soham Biren Katlariwala</b>, Fahima Hossain Muna</span>
             <span class="venue">IEEE International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON 2026), Jashore University of Science and Technology, Bangladesh (hybrid), 18–19 September 2026. Paper 552. IEEE Xplore (forthcoming).</span>
           </li>
           <li class="pub first" data-type="conference">
-            <div class="pub-head"><span class="id">C12</span><span class="badge">Abstract</span><span class="badge wait">Accepted</span><span class="badge">Poster</span></div>
+            <div class="pub-head"><span class="id">C12</span><span class="badge">Abstract</span><span class="badge ok">Presented</span><span class="badge">Poster</span></div>
             <span class="title">Predicting household food security among climate-vulnerable coastal women in Bangladesh using explainable artificial intelligence</span>
             <span class="authors"><b>Soham Biren Katlariwala</b>, Fahima Hossain Muna</span>
             <span class="venue">1st JURS International Conference on Interdisciplinary Research for Sustainability, Innovation &amp; Global Challenges (JICIRSIGC 2026), Jahangirnagar University, Savar, Dhaka, Bangladesh, 29 August 2026.</span>
           </li>
           <li class="pub first" data-type="conference">
-            <div class="pub-head"><span class="id">C11</span><span class="badge wait">Forthcoming</span><span class="badge">Corresponding author</span></div>
+            <div class="pub-head"><span class="id">C11</span><span class="badge ok">Presented</span><span class="badge">Corresponding author</span></div>
             <span class="title">Anatomical GraphSAGE-enhanced CNN ensemble for paediatric bone age estimation with Monte Carlo dropout</span>
             <span class="authors"><b>Soham Biren Katlariwala</b>, Jigarkumar D. Patel, Jigneshkumar A. Chauhan, Narendrakumar I. Patel, Dhaval K. Raval, Chandrakant D. Prajapati</span>
             <span class="venue">Global Conference on Cloud Computing, Virtualization &amp; Metaverse (MetaSphere 2026), IEM Kolkata, August 2026. Springer proceedings.</span>
           </li>
           <li class="pub first" data-type="conference">
-            <div class="pub-head"><span class="id">C10</span><span class="badge wait">Forthcoming</span><span class="badge">Corresponding author</span></div>
+            <div class="pub-head"><span class="id">C10</span><span class="badge ok">Presented</span><span class="badge">Corresponding author</span></div>
             <span class="title">Temporal cart memory and billing verification: a three-component framework for vision-based smart trolley systems</span>
             <span class="authors"><b>Soham Biren Katlariwala</b>, Jigneshkumar A. Chauhan, Jigarkumar D. Patel, Narendrakumar I. Patel, Dhaval K. Raval, Chandrakant D. Prajapati</span>
             <span class="venue">Global Conference on Cloud Computing, Virtualization &amp; Metaverse (MetaSphere 2026), IEM Kolkata, August 2026. Springer proceedings.</span>
           </li>
           <li class="pub" data-type="conference">
-            <div class="pub-head"><span class="id">C9</span><span class="badge wait">Forthcoming</span><span class="badge">Corresponding author</span></div>
+            <div class="pub-head"><span class="id">C9</span><span class="badge ok">Presented</span><span class="badge">Corresponding author</span></div>
             <span class="title">Criterion-level automated scoring of the FMS deep squat using interpretable 2D pose geometry</span>
             <span class="authors">Jigneshkumar A. Chauhan, Jigarkumar D. Patel, Narendrakumar I. Patel, <b>Soham Biren Katlariwala</b></span>
             <span class="venue">Global Conference on Cloud Computing, Virtualization &amp; Metaverse (MetaSphere 2026), IEM Kolkata, August 2026. Springer proceedings.</span>
@@ -878,24 +879,24 @@ footer a { color: var(--muted); }
         <li><span class="when">18–20 Dec 2026</span><div><div class="org">6th International Conference on Machine Learning, IoT and Big Data (ICMIB 2026)</div><p class="desc">1 paper (first author) · Presented orally · 20% acceptance · Springer proceedings (forthcoming)</p></div></li>
         <li><span class="when">17–20 Dec 2026</span><div><div class="org">Forum for Information Retrieval Evaluation (FIRE 2026), Indian Statistical Institute, Kolkata</div><p class="desc">1 regular paper (first author) · Presented · 17.3% acceptance (9 of 52 regular papers)</p></div></li>
         <li><span class="when">17–19 Dec 2026</span><div><div class="org">9th International Conference on Mechanical, Industrial and Energy Engineering (ICMIEE 2026), Khulna University of Engineering &amp; Technology (KUET), Khulna, Bangladesh</div><p class="desc">1 paper (co-author) · Presented orally</p></div></li>
-        <li><span class="when">10–13 Dec 2026</span><div><div class="org">87th National Congress of the Italian Society of Cardiology (SIC 2026), Centro Congressi Rome Cavalieri, Rome, Italy</div><p class="desc">1 abstract (co-author) · Systematic review and meta-analysis</p></div></li>
+        <li><span class="when">10–13 Dec 2026</span><div><div class="org">87th National Congress of the Italian Society of Cardiology (SIC 2026), Centro Congressi Rome Cavalieri, Rome, Italy</div><p class="desc">1 abstract (co-author) · Presented · Systematic review and meta-analysis</p></div></li>
         <li><span class="when">10–12 Dec 2026</span><div><div class="org">14th International Conference on Electrical and Computer Engineering (ICECE 2026), BUET, Dhaka, Bangladesh</div><p class="desc">1 paper (first author) · Presented orally · IEEE Xplore (forthcoming)</p></div></li>
         <li><span class="when">10–11 Dec 2026</span><div><div class="org">IEEE International Conference on Machine Learning and Applied Network Technologies (ICMLANT 2026)</div><p class="desc">1 paper (first author) · Presented · IEEE Xplore (forthcoming)</p></div></li>
         <li><span class="when">8–9 Dec 2026</span><div><div class="org">International Conference on Recent Progresses in Science, Engineering and Technology (ICRPSET 2026), University of Rajshahi, Bangladesh</div><p class="desc">1 paper (co-author) · Presented online, 9 Dec 2026 · IEEE track</p></div></li>
         <li><span class="when">Dec 2026</span><div><div class="org">ESMO Asia Congress 2026</div><p class="desc">1 abstract (co-author) · Published in <em>Annals of Oncology</em> 37(Suppl 4)</p></div></li>
         <li><span class="when">Dec 2026</span><div><div class="org">68th American Society of Hematology (ASH) Annual Meeting and Exposition</div><p class="desc">2 abstracts (co-author) · Published online in <em>Blood</em> 148(Suppl 1)</p></div></li>
-        <li><span class="when">27–29 Nov 2026</span><div><div class="org">IEEE International Conference on Bioinformatics and Bioengineering (BIBE 2026)</div><p class="desc">2 full papers (1 as first author) · IEEE proceedings (forthcoming)</p></div></li>
+        <li><span class="when">27–29 Nov 2026</span><div><div class="org">IEEE International Conference on Bioinformatics and Bioengineering (BIBE 2026)</div><p class="desc">2 full papers (1 as first author) · Presented · IEEE proceedings (forthcoming)</p></div></li>
         <li><span class="when">19–20 Nov 2026</span><div><div class="org">Third International Conference on Data Science and Communication (ICTDsC 2026), Siliguri Institute of Technology, India</div><p class="desc">2 papers (1 as first author; corresponding author on both) · Two oral presentations, presented 20 Nov 2026 · Springer <em>Lecture Notes in Networks and Systems</em> (forthcoming)</p></div></li>
         <li><span class="when">17–20 Nov 2026</span><div><div class="org">Society of Vascular and Interventional Neurology (SVIN) 2026 Annual Meeting, Las Vegas, NV</div><p class="desc">4 abstracts (2 as first author) · Moderated poster presented (first author) · Published in <em>Stroke: Vascular and Interventional Neurology</em> 6(Suppl 1)</p></div></li>
         <li><span class="when">Nov 2026</span><div><div class="org">American Heart Association (AHA) Scientific Sessions 2026</div><p class="desc">5 abstracts (1 as first author) · Published in <em>Circulation</em> 154(Suppl 1)</p></div></li>
         <li><span class="when">Oct–Nov 2026</span><div><div class="org">Congress of Neurological Surgeons (CNS) 2026 Annual Meeting, Washington, DC</div><p class="desc">2 first-author posters · Presented in the Digital Abstract Gallery</p></div></li>
         <li><span class="when">Oct–Nov 2026</span><div><div class="org">Transcatheter Cardiovascular Therapeutics (TCT) 2026, Cardiovascular Research Foundation, San Diego, CA</div><p class="desc">2 first-author abstracts · Published in <em>Journal of the American College of Cardiology (JACC)</em> 88(18_Suppl)</p></div></li>
-        <li><span class="when">Oct–Nov 2026</span><div><div class="org">1st International Conference on Numerical Methods and Statistical Computing for Engineering Applications (NUMSTAT 2026), ABV-Indian Institute of Information Technology and Management Gwalior, India</div><p class="desc">1 abstract (first author) · Abstract 09M</p></div></li>
+        <li><span class="when">Oct–Nov 2026</span><div><div class="org">1st International Conference on Numerical Methods and Statistical Computing for Engineering Applications (NUMSTAT 2026), ABV-Indian Institute of Information Technology and Management Gwalior, India</div><p class="desc">1 abstract (first author) · Presented · Abstract 09M</p></div></li>
         <li><span class="when">Oct 2026</span><div><div class="org">IEEE International Women in Engineering (WIE) Conference on Electrical and Computer Engineering (WIECON-ECE 2026), Southeast University, Dhaka, Bangladesh</div><p class="desc">1 paper (co-author) · Presented online · IEEE Xplore (forthcoming)</p></div></li>
         <li><span class="when">Oct 2026</span><div><div class="org">American College of Gastroenterology (ACG) 2026 Annual Scientific Meeting</div><p class="desc">3 abstracts (co-author) · Published in <em>The American Journal of Gastroenterology</em> 121(10S1)</p><p class="desc">Our co-authored poster on AI-assisted esophagogastroduodenoscopy for gastric neoplasm detection was presented by co-author Sabeera Mohammed, who received an <span class="award">Outstanding Poster Presenter</span> award.</p><div class="photos"><a href="images/acg2026-outstanding-poster.jpg" target="_blank" rel="noopener"><img src="images/acg2026-outstanding-poster.jpg" alt="Outstanding Poster Presenter ribbon in front of the ACG 2026 poster on AI-assisted esophagogastroduodenoscopy" loading="lazy"></a></div></div></li>
         <li><span class="when">Oct 2026</span><div><div class="org">International Conference on AI in Computational Science and Engineering (IC-AICSE 2026), Everest Engineering College, Lalitpur, Nepal</div><p class="desc">Oral presentation (first author) · Technically supported by IEEE Nepal Section</p></div></li>
-        <li><span class="when">Sep 2026</span><div><div class="org">IEEE International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON 2026), Jashore University of Science and Technology, Bangladesh</div><p class="desc">1 paper (co-author) · Hybrid · IEEE Xplore (forthcoming)</p></div></li>
-        <li><span class="when">Aug 2026</span><div><div class="org">1st JURS International Conference on Interdisciplinary Research for Sustainability, Innovation &amp; Global Challenges (JICIRSIGC 2026), Jahangirnagar University, Dhaka, Bangladesh</div><p class="desc">1 abstract (first author) · Poster</p></div></li>
+        <li><span class="when">Sep 2026</span><div><div class="org">IEEE International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON 2026), Jashore University of Science and Technology, Bangladesh</div><p class="desc">1 paper (co-author) · Presented (hybrid) · IEEE Xplore (forthcoming)</p></div></li>
+        <li><span class="when">Aug 2026</span><div><div class="org">1st JURS International Conference on Interdisciplinary Research for Sustainability, Innovation &amp; Global Challenges (JICIRSIGC 2026), Jahangirnagar University, Dhaka, Bangladesh</div><p class="desc">1 abstract (first author) · Presented as a poster</p></div></li>
         <li><span class="when">Aug 2026</span><div><div class="org">Global Conference on Cloud Computing, Virtualization &amp; Metaverse (MetaSphere 2026), IEM Kolkata</div><p class="desc">3 papers presented (2 as first author; corresponding author on all three) · Springer proceedings (forthcoming)</p></div></li>
         <li><span class="when">Jul 2026</span><div><div class="org">First IEEE International Conference on Intelligent Electronics and Computational Systems (IECS 2026), VIT Bhopal University, India</div><p class="desc">1 paper (first author) · Presented · Published in IEEE Xplore</p></div></li>
         <li><span class="when">2026</span><div><div class="org">American Academy of Developmental Medicine and Dentistry (AADMD) One Voice Conference, Alliance for Oral Health Across Borders</div><p class="desc">Poster presented (co-author): AI-driven severity grading of dental caries (poster board 43)</p><div class="photos"><a href="images/aadmd-poster.jpg" target="_blank" rel="noopener"><img src="images/aadmd-poster.jpg" alt="AADMD One Voice Conference poster on AI-driven severity grading of dental caries" loading="lazy"></a><a href="images/aadmd-poster-board.jpg" target="_blank" rel="noopener"><img src="images/aadmd-poster-board.jpg" alt="The dental caries poster on board 43 at the AADMD One Voice Conference" loading="lazy"></a></div></div></li>
